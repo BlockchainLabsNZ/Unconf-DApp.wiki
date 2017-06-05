@@ -18,13 +18,6 @@ At a minimum someone should be able to create an Unconference event with a locat
 
 **Contributors:**
 
-Preferred Name: Paul
-Github Handle: @salis
-Twitter Handle: @paulsalis
-
-Preferred Name: Klaus
-Github Handle: @janther
-Twitter Handle: @KlausHott
-
-Preferred Name: Isaac
-Github Handle: @isaacpayne
+* Paul @salis
+* Klaus @janther
+* Isaac @isaacpayne
