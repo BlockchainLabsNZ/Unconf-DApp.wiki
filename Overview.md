@@ -11,7 +11,7 @@ At a minimum someone should be able to create an Unconference event with a locat
 
 **Getting Started:**
 * [Overview](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/overview)
-* [Process flow](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/TODO)
+* [Process flow](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/Process-Flow)
 * [Contributing](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/TODO)
 * [Testing](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/TODO)
 * [Deploying](https://github.com/BlockchainLabsNZ/Unconf-DApp/wiki/TODO)
